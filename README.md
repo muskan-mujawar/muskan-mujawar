@@ -3,7 +3,8 @@
 
 
 
-<img src="https://canva.link/wrurczt62i7notn" width="100%" alt="Muskan Mujawar Banner">
+<img width="3780" height="1890" alt="Grey Modern Marketing Manager Banner Landscape" src="https://github.com/user-attachments/assets/056a3f4a-de74-407a-afd7-dfce7ced6e87" />
+
 
 </div>
 
