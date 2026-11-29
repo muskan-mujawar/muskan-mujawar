@@ -36,7 +36,7 @@
 
 ### 🤝 Connect With Me
 
-- LinkedIn: [My LinkedIn]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/muskan-mujawar-231a04323/))
+- LinkedIn: [My LinkedIn][[(https://www.linkedin.com/in/muskan-mujawar-231a04323/)]]
 - GitHub: [My GitHub]([YOUR_GITHUB_URL](https://github.com/muskan-mujawar/muskan-mujawar))
 
 ---
