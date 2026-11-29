@@ -9,15 +9,15 @@
 </div>
 
 ---
-
 ### 👩‍💻 About Me
 
 - 🎓 Engineering Graduate
 - 📊 Interested in Data Analytics and Data Science
-- 🐍 Working with Python, SQL and Excel
-- 📈 Exploring Machine Learning and Data Visualization
+- 🐍 Working with Python, SQL, Excel and Scikit-learn
+- 🤖 Learning Machine Learning algorithms and core ML concepts
+- 📈 Exploring Data Visualization and Predictive Modeling
 - 🔍 Passionate about transforming data into meaningful insights
-- 🌱 Continuously learning and building practical projects
+- 🌱 Continuously learning, experimenting and building practical projects
 
 ### 🛠️ Technical Skills
 
@@ -36,8 +36,8 @@
 
 ### 🤝 Connect With Me
 
-- LinkedIn: [My LinkedIn](YOUR_LINKEDIN_URL)
-- GitHub: [My GitHub](YOUR_GITHUB_URL)
+- LinkedIn: [My LinkedIn]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/muskan-mujawar-231a04323/))
+- GitHub: [My GitHub]([YOUR_GITHUB_URL](https://github.com/muskan-mujawar/muskan-mujawar))
 
 ---
 
